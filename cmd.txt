@@ -1,0 +1,6 @@
+cd D:\Ingenium
+
+python -m streamlit run web.py
+
+https://github.com/SK8812/Signals-simulator.git
+https://github.com/SK8812/SIGNALS-SIMULATOR-WEB-APP.git
